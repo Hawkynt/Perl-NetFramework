@@ -19,6 +19,8 @@
 
 > A comprehensive clone of the .NET Framework Base Class Library (BCL) implemented in pure Perl.
 
+![Perl-NetFramework](docs/hero.svg)
+
 Perl-NetFramework brings the familiar .NET programming model to Perl, providing a rich set of classes, interfaces, and language constructs that mirror the .NET Framework's Base Class Library. This project enables developers to write Perl code using .NET-style patterns, object-oriented design, and familiar APIs.
 
 ## 🧭 Vision
